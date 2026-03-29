@@ -1,19 +1,21 @@
 # UnixTree
 
-UnixTree (`xt`) is a curses-based file tree navigator and manager for Unix/Linux systems, modelled on the classic ZTree/ZTGOLD file manager from DOS. It provides a three-panel interface — a directory tree (upper left), disk and node statistics (upper right), and a file list (lower) — controlled entirely from the keyboard.
+A curses-based file manager for Unix/Linux, modelled on the classic ZTree/XTGOLD file managers from DOS. Three-panel interface — directory tree (upper left), disk and node statistics (upper right), and file list (lower) — controlled entirely from the keyboard.
 
-This repository is a fork of [dokakod/unixtree](https://github.com/dokakod/unixtree), which preserves the original source by **Rob Juergens**, the author of UnixTree.
+This repository is a fork of [dokakod/unixtree](https://github.com/dokakod/unixtree), which preserves the original source by **Rob Juergens**.
+
+![UnixTree](screenshot.png)
 
 ---
 
 ## Pages
 
-- [[Building from Source]]
 - [[Installation]]
 - [[Terminal Requirements]]
-- [[Patches Applied]]
+- [[Building from Source]]
 - [[Command Reference]]
 - [[Keyboard Reference]]
+- [[Patches Applied]]
 - [[Credits]]
 
 ---
