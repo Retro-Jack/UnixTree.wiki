@@ -38,6 +38,4 @@ UnixTree bundles several third-party libraries as part of its source tree:
 
 ## This Fork
 
-Packaged and patched for modern 64-bit Linux by **Retro-Jack** (https://github.com/Retro-Jack).
-
 Changes made in this fork are limited to the minimum necessary to compile cleanly with GCC on modern 64-bit systems. No functional changes have been made to the program. See [[Patches Applied]] for the full list.
